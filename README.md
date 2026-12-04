@@ -8,5 +8,3 @@ I build AI assistants and automation for companies - and the business cases that
 
 #### Find me
 [Portfolio](https://lauphilip.github.io) · [LinkedIn](https://www.linkedin.com/in/philip--lau/) · [philip15@live.dk](mailto:philip15@live.dk)
-
-The portfolio has a one-page [quick view](https://lauphilip.github.io/#quick), and a chat assistant you can ask about my work.
